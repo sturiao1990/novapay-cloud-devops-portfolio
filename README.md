@@ -54,9 +54,9 @@ pagamentos em EC2, o security group dele e os discos foram criados à mão no co
 4. Eu reviso o mapa, o inventário e os riscos, decido o que corrigir primeiro e faço o commit de tudo.
 
 ## O que eu aprendi
-- [uma coisa sobre dirigir agentes de IA e revisar o trabalho deles]
-- [uma coisa sobre infraestrutura como código vs recursos criados à mão]
-- [uma coisa sobre custo ou risco numa conta cloud]
+- Você precisa saber onde quer chegar e o resultado que precisa alcançar para poder delegar aos agentes.
+- Se você não sabe, o agente também não vai saber.
+- Em um ambiente serio, nao existe tentativa erro. Existe planejamento e condução das atividades.
 
 ## Tecnologias
 AWS (CloudFormation, S3, IAM, CloudFront, API Gateway, Lambda, DynamoDB, EventBridge, CloudWatch, EC2, EBS) · Claude
